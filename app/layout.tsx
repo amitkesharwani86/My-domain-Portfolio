@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { Space_Grotesk, Orbitron } from "next/font/google";
+import Script from "next/script";
 import "./globals.css";
 import { cn } from "@/lib/utils";
 import { PageLoader } from "@/components/page-loader";
@@ -53,6 +54,9 @@ export const metadata: Metadata = {
     description,
     images: ["/og-image.svg"]
   },
+  other: {
+    "google-adsense-account": "ca-pub-7959847031528891"
+  },
   alternates: {
     canonical: siteUrl
   }
@@ -72,6 +76,11 @@ export default function RootLayout({
           orbitron.variable
         )}
       >
+        <Script
+          src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7959847031528891"
+          crossOrigin="anonymous"
+          strategy="afterInteractive"
+        />
         <PageLoader />
         {children}
       </body>

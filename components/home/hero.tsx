@@ -14,20 +14,20 @@ const SceneShell = dynamic(
 
 export function Hero() {
   return (
-    <section id="home" className="relative overflow-hidden px-6 pb-16 pt-32 md:px-8 md:pt-36">
-      <div className="mx-auto grid max-w-7xl items-center gap-14 lg:grid-cols-[1.1fr_0.9fr]">
+    <section id="home" className="relative overflow-hidden px-5 pb-14 pt-28 md:px-8 md:pb-16 md:pt-36">
+      <div className="mx-auto grid max-w-7xl items-center gap-10 lg:grid-cols-[1.1fr_0.9fr] lg:gap-14">
         <div className="relative z-10 space-y-8">
-          <div className="inline-flex items-center gap-3 rounded-full border border-cyan-400/20 bg-cyan-400/10 px-4 py-2 text-xs uppercase tracking-[0.35em] text-cyan-200">
+          <div className="inline-flex max-w-full items-center gap-3 rounded-full border border-cyan-400/20 bg-cyan-400/10 px-4 py-2 text-[10px] uppercase tracking-[0.28em] text-cyan-200 sm:text-xs sm:tracking-[0.35em]">
             Available for internships and collaborations
           </div>
           <div className="space-y-5">
-            <p className="display-font text-sm uppercase tracking-[0.55em] text-cyan-300/75">
+            <p className="display-font text-[11px] uppercase tracking-[0.38em] text-cyan-300/75 sm:text-sm sm:tracking-[0.55em]">
               Future-focused Software Engineer
             </p>
-            <h1 className="display-font max-w-4xl text-5xl font-semibold leading-none md:text-7xl">
+            <h1 className="display-font max-w-4xl text-4xl font-semibold leading-none sm:text-5xl md:text-7xl">
               Amit Kumar <span className="text-gradient">Kesharwani</span>
             </h1>
-            <p className="max-w-2xl text-lg leading-8 text-slate-300 md:text-xl">
+            <p className="max-w-2xl text-base leading-7 text-slate-300 md:text-xl md:leading-8">
               Computer Science undergraduate skilled in DSA, Web Development, and Cyber Security.
               Experienced in building scalable applications, optimizing algorithms, and developing secure systems.
             </p>
@@ -47,27 +47,39 @@ export function Hero() {
               Download Resume <Download size={16} />
             </Link>
           </div>
-          <div className="flex flex-wrap gap-4">
-            <Link href={siteConfig.links.github} target="_blank" className="inline-flex items-center gap-2 text-slate-300 transition hover:text-cyan-300">
+          <div className="flex flex-wrap gap-3 sm:gap-4">
+            <Link
+              href={siteConfig.links.github}
+              target="_blank"
+              className="inline-flex items-center gap-2 rounded-full border border-cyan-400/10 bg-white/5 px-4 py-2 text-sm text-slate-300 transition hover:border-cyan-300/35 hover:text-cyan-300"
+            >
               <Github size={18} /> GitHub
             </Link>
-            <Link href={siteConfig.links.linkedin} target="_blank" className="inline-flex items-center gap-2 text-slate-300 transition hover:text-cyan-300">
+            <Link
+              href={siteConfig.links.linkedin}
+              target="_blank"
+              className="inline-flex items-center gap-2 rounded-full border border-cyan-400/10 bg-white/5 px-4 py-2 text-sm text-slate-300 transition hover:border-cyan-300/35 hover:text-cyan-300"
+            >
               <Linkedin size={18} /> LinkedIn
             </Link>
-            <Link href={siteConfig.links.leetcode} target="_blank" className="inline-flex items-center gap-2 text-slate-300 transition hover:text-cyan-300">
+            <Link
+              href={siteConfig.links.leetcode}
+              target="_blank"
+              className="inline-flex items-center gap-2 rounded-full border border-cyan-400/10 bg-white/5 px-4 py-2 text-sm text-slate-300 transition hover:border-cyan-300/35 hover:text-cyan-300"
+            >
               <span className="display-font text-xs tracking-[0.3em]">LC</span> LeetCode
             </Link>
           </div>
         </div>
 
-        <div className="relative min-h-[520px]">
+        <div className="relative min-h-[340px] sm:min-h-[420px] lg:min-h-[520px]">
           <div className="absolute inset-0 rounded-[2rem] bg-gradient-to-br from-cyan-400/10 via-transparent to-purple-500/10 blur-3xl" />
           <div className="absolute inset-0">
             <SceneShell />
           </div>
           <div className="relative z-10 flex h-full items-center justify-center">
-            <TiltCard className="glass-panel neon-ring glow-border rounded-[2rem] p-5">
-              <div className="relative h-72 w-72 overflow-hidden rounded-full border border-cyan-200/20 bg-[#0b1327] sm:h-80 sm:w-80">
+            <TiltCard className="glass-panel neon-ring glow-border rounded-[2rem] p-3 sm:p-5">
+              <div className="relative h-56 w-56 overflow-hidden rounded-full border border-cyan-200/20 bg-[#0b1327] sm:h-72 sm:w-72 lg:h-80 lg:w-80">
                 <div className="absolute inset-0 bg-[radial-gradient(circle_at_top,rgba(76,201,255,0.25),transparent_60%)]" />
                 <Image
                   src="/profile.jpg"
